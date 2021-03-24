@@ -1,5 +1,20 @@
 ## Resources
 
+Information from UCLA & GGU
+1. Youth Support
+   * List of Juvenile Court Terminology - [NJDC's Juvenile Court Terminology](https://drive.google.com/file/d/17-pf7vskWMtDNlIDE7yYCrjkNJvEjZ_B/view?usp=sharing)
+   * Research Paper - [Juveniles' Beliefs About and Perceptions of Probation Predict Technical Violations and Delinquency](https://drive.google.com/file/d/1pnIjip3ftANSEWcv0-DVZbOOvNiuVC-V/view?usp=sharing)
+   * Research Paper - [What They Don't Know Can Hurt Them: Mothers' Legal Knowledge and Youth Re-Offending](https://drive.google.com/file/d/1jyolI0IQXeYYRtPgqhs7VN8AZYDpeSIN/view?usp=sharing) (Corresponding [Word Doc Version](https://docs.google.com/document/d/1_k1oWFJ76axf5sP-p9HpQpByDhLpl6GzAbOYxr7Va04/edit?usp=sharing))
+1. Surveys
+1. Manual
+1. KIP Overview
+1. Games
+1. Flows and Journeys
+1. Checklists
+1. Background Info
+1. Attorney Info
+
+
 More resources to be added as project progresses:
 
 1. [GoFullPage Screenshot Chrome Extension](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl?hl=en)
