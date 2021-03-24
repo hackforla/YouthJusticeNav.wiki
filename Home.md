@@ -30,4 +30,4 @@ A project with UCLA and GGU School's of Law to help defendants in the Juvenile J
 
 ## Project One Sheet
 
-You can access our [project one sheet here]().
+You can access our [project one sheet here](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Youth-Justice-Nav-Product-One-Sheet.pdf).
