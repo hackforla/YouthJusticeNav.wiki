@@ -1,10 +1,10 @@
 **_DRAFT NOT YET FILLED OUT_**. -- see the [Civic Tech Index wiki](https://github.com/civictechindex/CTI-website-frontend/wiki) for a working example.
 
-# Welcome to the [REPLACE WITH YOUR WIKI NAME] Wiki!
+# Welcome to the Youth Justice Nav Wiki!
 
 ## Project Definition
 
-[ADD DEFINITION]
+A project with UCLA and GGU School's of Law to help defendants in the Juvenile Justice system in Los Angeles County. The aim of the project is to educate youth on how to navigate the justice system in LA County.
 
 ## Introduction To The Project
 
