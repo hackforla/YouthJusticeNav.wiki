@@ -14,6 +14,8 @@ Information from UCLA & GGU
    * Juvenile Justice Manual - [A Guide to Navigating the L.A. Juvenile Justice System](https://drive.google.com/file/d/187_bQXhWuXZ4dNv3cKCr4XmwvAEPyhOZ/view?usp=sharing)
    * Fact Sheet - [Youth Law Center Overview of the Juvenile Justice System in California](https://drive.google.com/file/d/151FijrxoBO791CF_heYx5N8UNzdHf_Kr/view?usp=sharing)
 1. KIP Overview
+   * Concept Paper One Sheet - [Knowledge is Power: Empowering Youth in the Juvenile Justice System to Understand Their Rights Through Participatory Education](https://docs.google.com/document/d/11b-PbLEH1xvHhq1Po5xR6QMSQ_-a7jS1/edit)
+   * Content Map - [Knowledge is Power Table of Contents](https://docs.google.com/document/d/18NCdT5xydvfGA5VC8zn6AwcjYPOqdysQ/edit#heading=h.gjdgxs)
 1. Games
 1. Flows and Journeys
 1. Checklists
