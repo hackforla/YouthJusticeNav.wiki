@@ -21,6 +21,8 @@ Information from UCLA & GGU
 1. Flows and Journeys
    * Poster - [Flowchart Created by National Juvenile Defender Center Describing the Entire Procedure](https://drive.google.com/file/d/1Occ_J9oe_Ff4wLr3J5cZMO7IYtO4GFPv/view?usp=sharing)
 1. Checklists
+   * P.L.A.C.E - [A Checklist for Affected Juvenile with Suggested Information to Gather when Arrested](https://docs.google.com/document/d/10vK3PtkuI-QtuV9HxUTtUIvlPRhZePBwQVfS2bnDL5Y/edit)
+   * Questions Checklist - [Recommended Questions to Ask Your Attorney](https://docs.google.com/document/d/1Lm1b73Ox3JXgHSG7uqd0aoVoBTaW_HYc/edit)
 1. Background Info
 1. Attorney Info
 
