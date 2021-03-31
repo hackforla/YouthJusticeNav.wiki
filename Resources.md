@@ -2,9 +2,9 @@
 
 Information from UCLA & GGU
 1. Youth Support
-   * List of Juvenile Court Terminology - [NJDC's Juvenile Court Terminology](https://drive.google.com/file/d/17-pf7vskWMtDNlIDE7yYCrjkNJvEjZ_B/view?usp=sharing)
-   * Research Paper - [Juveniles' Beliefs About and Perceptions of Probation Predict Technical Violations and Delinquency](https://drive.google.com/file/d/1pnIjip3ftANSEWcv0-DVZbOOvNiuVC-V/view?usp=sharing)
-   * Research Paper - [What They Don't Know Can Hurt Them: Mothers' Legal Knowledge and Youth Re-Offending](https://drive.google.com/file/d/1jyolI0IQXeYYRtPgqhs7VN8AZYDpeSIN/view?usp=sharing) (Corresponding [Word Doc Version](https://docs.google.com/document/d/1_k1oWFJ76axf5sP-p9HpQpByDhLpl6GzAbOYxr7Va04/edit?usp=sharing))
+   * Information Guide - [A Guide to Collateral Consequences of Juvenile Court Involvement](https://drive.google.com/file/d/1YVckLDVgIbuIuGnlF4QgE8rbUKxgD-l5/view?usp=sharing)
+   * Interview Results - [Writing for Kids Recommendations and Resources](https://docs.google.com/document/d/19gEQkS4grwCi3t9cb1KlOa6OZEfl6S36/edit#heading=h.gjdgxs)
+   * Research Paper - [Counseling Children and Youth in Times of Crisis: Tips to Achieve Success and Avoid Pitfalls](https://drive.google.com/drive/folders/1D9x0Nkehnqz0TrWKEuT2tmV348KyoZK1)
 1. Surveys
    * Youth Survey Results - [Juveniles Response to A Survey about Prior Experience with The Court](https://docs.google.com/document/d/1MyChpQonjgK2_BfcCsFHQiQpVDVHT7qU/edit#heading=h.gjdgxs)
    * Meeting Notes - [Community Brainstorm for Product Requirements and Information Needed](https://docs.google.com/document/d/1gr5j-KKAJG76cXV0Ifl3MRzii2Rqk5UC/edit)
@@ -24,6 +24,9 @@ Information from UCLA & GGU
    * P.L.A.C.E - [A Checklist for Affected Juvenile with Suggested Information to Gather when Arrested](https://docs.google.com/document/d/10vK3PtkuI-QtuV9HxUTtUIvlPRhZePBwQVfS2bnDL5Y/edit)
    * Questions Checklist - [Recommended Questions to Ask Your Attorney](https://docs.google.com/document/d/1Lm1b73Ox3JXgHSG7uqd0aoVoBTaW_HYc/edit)
 1. Background Info
+   * List of Juvenile Court Terminology - [NJDC's Juvenile Court Terminology](https://drive.google.com/file/d/17-pf7vskWMtDNlIDE7yYCrjkNJvEjZ_B/view?usp=sharing)
+   * Research Paper - [Juveniles' Beliefs About and Perceptions of Probation Predict Technical Violations and Delinquency](https://drive.google.com/file/d/1pnIjip3ftANSEWcv0-DVZbOOvNiuVC-V/view?usp=sharing)
+   * Research Paper - [What They Don't Know Can Hurt Them: Mothers' Legal Knowledge and Youth Re-Offending](https://drive.google.com/file/d/1jyolI0IQXeYYRtPgqhs7VN8AZYDpeSIN/view?usp=sharing) (Corresponding [Word Doc Version](https://docs.google.com/document/d/1_k1oWFJ76axf5sP-p9HpQpByDhLpl6GzAbOYxr7Va04/edit?usp=sharing))
 1. Attorney Info
 
 
