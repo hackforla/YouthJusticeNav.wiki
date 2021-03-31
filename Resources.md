@@ -19,6 +19,7 @@ Information from UCLA & GGU
 1. Games
    * Jeopardy Game - [Basic Jeopardy Game that Describes Four Different Aspects of the Justice Sysytem: Basics/Dual Status/Probation/LARRC](https://docs.google.com/presentation/d/1nS__d1_wa6UwIPZiCWUkmPnUoeFrxdQP/edit#slide=id.p1)
 1. Flows and Journeys
+   * Poster - [Flowchart Created by National Juvenile Defender Center Describing the Entire Procedure](https://drive.google.com/file/d/1Occ_J9oe_Ff4wLr3J5cZMO7IYtO4GFPv/view?usp=sharing)
 1. Checklists
 1. Background Info
 1. Attorney Info
