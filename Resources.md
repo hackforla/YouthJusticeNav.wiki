@@ -11,6 +11,8 @@ Information from UCLA & GGU
    * [Youth Survey](https://drive.google.com/file/d/1ZAMCg4J9JSV_zIPH1dIyu0Ncp5dO2552/view?usp=sharing)
    * [Family Survey](https://drive.google.com/file/d/1FFINsHmV2c_0NzrnYzkQ9Ky3eSqUozup/view?usp=sharing)
 1. Manual
+   * Juvenile Justice Manual - [A Guide to Navigating the L.A. Juvenile Justice System](https://drive.google.com/file/d/187_bQXhWuXZ4dNv3cKCr4XmwvAEPyhOZ/view?usp=sharing)
+   * Fact Sheet - [Youth Law Center Overview of the Juvenile Justice System in California](https://drive.google.com/file/d/151FijrxoBO791CF_heYx5N8UNzdHf_Kr/view?usp=sharing)
 1. KIP Overview
 1. Games
 1. Flows and Journeys
