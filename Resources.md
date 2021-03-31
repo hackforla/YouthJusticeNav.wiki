@@ -1,5 +1,8 @@
 ## Resources
 
+Useful Chrome Extension:
+1. [GoFullPage Screenshot Chrome Extension](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl?hl=en)
+
 Information from UCLA & GGU
 1. Youth Support
    * Information Guide - [A Guide to Collateral Consequences of Juvenile Court Involvement](https://drive.google.com/file/d/1YVckLDVgIbuIuGnlF4QgE8rbUKxgD-l5/view?usp=sharing)
@@ -28,8 +31,10 @@ Information from UCLA & GGU
    * Research Paper - [Juveniles' Beliefs About and Perceptions of Probation Predict Technical Violations and Delinquency](https://drive.google.com/file/d/1pnIjip3ftANSEWcv0-DVZbOOvNiuVC-V/view?usp=sharing)
    * Research Paper - [What They Don't Know Can Hurt Them: Mothers' Legal Knowledge and Youth Re-Offending](https://drive.google.com/file/d/1jyolI0IQXeYYRtPgqhs7VN8AZYDpeSIN/view?usp=sharing) (Corresponding [Word Doc Version](https://docs.google.com/document/d/1_k1oWFJ76axf5sP-p9HpQpByDhLpl6GzAbOYxr7Va04/edit?usp=sharing))
 1. Attorney Info
+   * Guideline - [Juvenile Defense Attorneys and Family Engagement](https://drive.google.com/file/d/181dqwn2o2g9gZaU0DOt0MmegJ6L0xDqR/view?usp=sharing)
+   * Checklist - [Juvenile Defense Raising Race Checklist](https://drive.google.com/drive/folders/1rt-odzwsGwlIM7vOxD5U_9hpiDJi2fEF)
+   * Checklist - [Juvenile Facilities Checklist for Defenders](https://drive.google.com/file/d/1iEB2mroplhWE3m7sL00Sr-BAsYCUmCaw/view?usp=sharing)
+   * Issue Brief - [Promoting Positive Development - The Critical Need to Reform Youth Probation Orders](https://drive.google.com/file/d/1e8tiAr0jlxH9gnoBeeGDXTiVwoWAOuMP/view?usp=sharing)
+   * Research Paper - [Guidelines for Attorneys Representing Youth in The Los Angeles Juvenile Delinquency Court](https://drive.google.com/file/d/1_Sb84cJ8sAIqPCfftJutQ_LlQl1iZaqo/view?usp=sharing)
 
-
-More resources to be added as project progresses:
-
-1. [GoFullPage Screenshot Chrome Extension](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl?hl=en)
+More resources to be added as project progresses
