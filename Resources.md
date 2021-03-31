@@ -6,6 +6,10 @@ Information from UCLA & GGU
    * Research Paper - [Juveniles' Beliefs About and Perceptions of Probation Predict Technical Violations and Delinquency](https://drive.google.com/file/d/1pnIjip3ftANSEWcv0-DVZbOOvNiuVC-V/view?usp=sharing)
    * Research Paper - [What They Don't Know Can Hurt Them: Mothers' Legal Knowledge and Youth Re-Offending](https://drive.google.com/file/d/1jyolI0IQXeYYRtPgqhs7VN8AZYDpeSIN/view?usp=sharing) (Corresponding [Word Doc Version](https://docs.google.com/document/d/1_k1oWFJ76axf5sP-p9HpQpByDhLpl6GzAbOYxr7Va04/edit?usp=sharing))
 1. Surveys
+   * Youth Survey Results - [Juveniles Response to A Survey about Prior Experience with The Court](https://docs.google.com/document/d/1MyChpQonjgK2_BfcCsFHQiQpVDVHT7qU/edit#heading=h.gjdgxs)
+   * Meeting Notes - [Community Brainstorm for Product Requirements and Information Needed](https://docs.google.com/document/d/1gr5j-KKAJG76cXV0Ifl3MRzii2Rqk5UC/edit)
+   * [Youth Survey](https://drive.google.com/file/d/1ZAMCg4J9JSV_zIPH1dIyu0Ncp5dO2552/view?usp=sharing)
+   * [Family Survey](https://drive.google.com/file/d/1FFINsHmV2c_0NzrnYzkQ9Ky3eSqUozup/view?usp=sharing)
 1. Manual
 1. KIP Overview
 1. Games
