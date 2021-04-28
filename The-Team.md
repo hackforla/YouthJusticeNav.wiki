@@ -1,5 +1,6 @@
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
+| [Bonnie Wolfe] | [Client Relationship Manager] |
 | [Olivia Chiong] | [Product Manager Lead] |
 | [Nielsen] | [Product Manager] |
 | [Leroy Tung] | [Product Manager] |
