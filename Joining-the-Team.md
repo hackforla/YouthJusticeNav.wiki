@@ -11,7 +11,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 
 1. Read [Introduction to the Project](https://github.com/hackforla/YouthJusticeNav/wiki) if you haven't already read it.  
 1. Join the Youth Justice Nav(https://hackforla.slack.com/archives/C01J94D6GAC) Slack channel and introduce yourself.
-1. Slack our PM [Olivia Chiong](https://hackforla.slack.com/team/U01GJC7VC6L) with your Gmail address.
+1. Slack our PM Lead [Olivia Chiong](https://hackforla.slack.com/team/U01GJC7VC6L) with your Gmail address.
 1. Accept your Google Drive invite to access the [shared folder](INSERT-GOOGLE-FOLDER-URL).
 1. Add yourself to the [Team Roster](INSERT-GOOGLE-SPREADSHEET-LINK) and inform PM after you have done so.
 1. Review the [Glossary](https://github.com/hackforla/YouthJusticeNav/wiki/Glossary).
