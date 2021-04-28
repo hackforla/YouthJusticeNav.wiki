@@ -2,20 +2,20 @@
 
 ### Introduction
 
-Welcome to the [INSERT PROJECT NAME HERE] team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
+Welcome to the Youth Justice Nav team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
 
 ***
 
 ### Let's go!
 If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
 
-1. Read [Introduction to the Project](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki) if you haven't already read it.  
-1. Join the [INSERT PROJECT NAME HERE](https://hackforla.slack.com/archives/[INSERT-PROJECT-SLACK-ID]) Slack channel and introduce yourself.
-1. Slack our PM [INSERT PM NAME HERE](https://hackforla.slack.com/team/SLACK-MEMBER-ID-FOR-PM) with your Gmail address.
+1. Read [Introduction to the Project](https://github.com/hackforla/YouthJusticeNav/wiki) if you haven't already read it.  
+1. Join the Youth Justice Nav(https://hackforla.slack.com/archives/C01J94D6GAC) Slack channel and introduce yourself.
+1. Slack our PM [Olivia Chiong](https://hackforla.slack.com/team/U01GJC7VC6L) with your Gmail address.
 1. Accept your Google Drive invite to access the [shared folder](INSERT-GOOGLE-FOLDER-URL).
 1. Add yourself to the [Team Roster](INSERT-GOOGLE-SPREADSHEET-LINK) and inform PM after you have done so.
-1. Review the [Glossary](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Glossary).
-1. Attend our weekly meetings on Thursdays at [INSERT MEETING TIMES].  You can find the link pinned in our slack channel.
+1. Review the [Glossary](https://github.com/hackforla/YouthJusticeNav/wiki/Glossary).
+1. Attend our weekly meetings on Wednesdays at 5:30PST. You can find the link pinned in our slack channel.
 
 
 ***
