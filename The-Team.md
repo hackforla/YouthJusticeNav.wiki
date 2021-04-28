@@ -1,4 +1,3 @@
-**_DRAFT NOT YET FILLED OUT_**
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
 | [Olivia Chiong] | [Product Manager Lead] |
