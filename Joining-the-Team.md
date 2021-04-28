@@ -7,7 +7,7 @@ Welcome to the Youth Justice Nav team! This guide will help get you up to speed 
 ***
 
 ### Let's go!
-If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
+If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so. Please make you attend a virtual onboarding session via Zoom to be assigned to a specific project. 
 
 1. Read [Introduction to the Project](https://github.com/hackforla/YouthJusticeNav/wiki) if you haven't already read it.  
 1. Join the Youth Justice Nav(https://hackforla.slack.com/archives/C01J94D6GAC) Slack channel and introduce yourself.
