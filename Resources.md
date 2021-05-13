@@ -8,6 +8,7 @@ Information from UCLA & GGU
    * Information Guide - [A Guide to Collateral Consequences of Juvenile Court Involvement](https://drive.google.com/file/d/1YVckLDVgIbuIuGnlF4QgE8rbUKxgD-l5/view?usp=sharing)
    * Interview Results - [Writing for Kids Recommendations and Resources](https://docs.google.com/document/d/19gEQkS4grwCi3t9cb1KlOa6OZEfl6S36/edit#heading=h.gjdgxs)
    * Research Paper - [Counseling Children and Youth in Times of Crisis: Tips to Achieve Success and Avoid Pitfalls](https://drive.google.com/drive/folders/1D9x0Nkehnqz0TrWKEuT2tmV348KyoZK1)
+   * Resource - [Writing for Kids Recommendations and Resources](https://docs.google.com/document/d/1csMazD9w703Llcb9lv906dqEKqUw_d6hM3whLkZEOUo/edit)
 1. Surveys
    * Youth Survey Results - [Juveniles Response to A Survey about Prior Experience with The Court](https://docs.google.com/document/d/1MyChpQonjgK2_BfcCsFHQiQpVDVHT7qU/edit#heading=h.gjdgxs)
    * Meeting Notes - [Community Brainstorm for Product Requirements and Information Needed](https://docs.google.com/document/d/1gr5j-KKAJG76cXV0Ifl3MRzii2Rqk5UC/edit)
