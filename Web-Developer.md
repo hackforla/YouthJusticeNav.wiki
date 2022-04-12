@@ -17,4 +17,4 @@
 
 1. Review notes on [security updates](https://github.com/hackforla/YouthJusticeNav/wiki/Security-Updates).
 
-1. [Site architecture document]() is coming soon.
+1. [Site architecture document] is coming soon.
