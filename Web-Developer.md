@@ -13,7 +13,7 @@
 
 ## Additional Reading
 
-1. Read about [WCAG 2.0 accessibility standards](https://github.com/civictechindex/CTI-website-frontend/wiki/ADA-Guide) and set up third-party tools for compliance testing.
+1. Read about [WCAG 2.0 accessibility standards](https://github.com/hackforla/YouthJusticeNav/wiki/ADA-Guide) and set up third-party tools for compliance testing.
 
 1. Review notes on [security updates](https://github.com/hackforla/YouthJusticeNav/wiki/Security-Updates).
 
