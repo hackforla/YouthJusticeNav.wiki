@@ -25,19 +25,19 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-[Web Developer](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Web-Developer)
+[Web Developer](https://github.com/hackforla/YouthJusticeNav/wiki/Web-Developer)
 
-[Designer](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Designer)
+[Designer](https://github.com/hackforla/YouthJusticeNav/wiki/Designer)
 
-[Researcher](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Researcher)
+[Researcher](https://github.com/hackforla/YouthJusticeNav/wiki/Researcher)
 
-[Data Scientist](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Data-Scientist)
+[Data Scientist](https://github.com/hackforla/YouthJusticeNav/wiki/Data-Scientist)
 
-[Content Writer](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Content-Writer)
+[Content Writer](https://github.com/hackforla/YouthJusticeNav/wiki/Content-Writer)
 
-[Product Manager/Owner](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Product-Manager-and-Owner)
+[Product Manager/Owner](https://github.com/hackforla/YouthJusticeNav/wiki/Product-Manager-and-Owner)
 
-[Other Volunteer](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Other-Volunteer)
+[Other Volunteer](https://github.com/hackforla/YouthJusticeNav/wiki/Other-Volunteer)
 
 ***
 
