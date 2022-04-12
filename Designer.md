@@ -1,7 +1,7 @@
 **[Figma File](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs)**
-* Editing privileges only available by logging into youthjusticenav@hackforla.org
+* You must be invited by the PM to edit the Figma file.
 
-**[Google Sites - YJN (Temporary Staging Site)](https://www.youthjusticenavigator.org/home)**
+**[Google Sites - YJN (Temporary Staging Site)](https://sites.google.com/)**
 * You must have a Google account to access editing privileges once invited.
 
 **Branded Assets**
