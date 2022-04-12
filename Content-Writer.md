@@ -1,6 +1,6 @@
 **_DRAFT NOT YET FILLED OUT_**
 
-1. Review existing copy on the [Youth Justice Navigator](https://YouthJusticeNavigator.org).
+1. Review existing copy on the [Youth Justice Navigator](https://www.youthjusticenavigator.org/).
 
 1. Review the [Figma](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs) for pages that are not yet published.
 
