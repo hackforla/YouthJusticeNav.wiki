@@ -1,8 +1,8 @@
 **_DRAFT NOT YET FILLED OUT_**
 
-1. Review existing copy on the [INSERT PROJECT NAME HERE](https://INSERT-URL-HERE).
+1. Review existing copy on the [INSERT PROJECT NAME HERE](https://YouthJusticeNavigator.org).
 
-1. Review the [Figma](INSERT-FIGMA-LINK-HERE) for pages that are not yet published.
+1. Review the [Figma](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs) for pages that are not yet published.
 
 1. Review the [Project Board](https://github.com/hackforla/YouthJusticeNav/projects/1) and identify an actionable backlog item.
 
