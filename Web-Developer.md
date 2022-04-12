@@ -1,10 +1,11 @@
 **_DRAFT NOT YET FILLED OUT_**
 
 ## Starting Checklist
+(The strike through items are for future expansion)
 
 1. Read the development [Readme](https://github.com/hackforla/YouthJusticeNav/blob/main/README.md) and set up your development environment.
 
-1. Review the project board by the type of issue you are looking for. The [Front End Coding Project Board]([INSERT-BOARD-FILTERED-BY-FRONT-END-LABEL]) or the [Back End Coding Project Board]([INSERT-BOARD-FILTERED-BY-BACK-END-LABEL]). Or you can check out the entire [project board](https://github.com/hackforla/YouthJusticeNav/projects/1) here.
+1. ~Review the project board by the type of issue you are looking for. The [Front End Coding Project Board]([INSERT-BOARD-FILTERED-BY-FRONT-END-LABEL]) or the [Back End Coding Project Board]([INSERT-BOARD-FILTERED-BY-BACK-END-LABEL]). Or you can~ check out the entire [project board](https://github.com/hackforla/YouthJusticeNav/projects/1) here.  
 
 1. Communicate with the PM about your interest in being assigned a task.
 
