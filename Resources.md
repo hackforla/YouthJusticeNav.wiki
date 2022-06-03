@@ -39,6 +39,6 @@ Information from UCLA & GGU
    * Issue Brief - [Promoting Positive Development - The Critical Need to Reform Youth Probation Orders](https://drive.google.com/file/d/1e8tiAr0jlxH9gnoBeeGDXTiVwoWAOuMP/view?usp=sharing)
    * Research Paper - [Guidelines for Attorneys Representing Youth in The Los Angeles Juvenile Delinquency Court](https://drive.google.com/file/d/1_Sb84cJ8sAIqPCfftJutQ_LlQl1iZaqo/view?usp=sharing)
 1. Content being developed for the website
-- [Google Drive Folder](https://drive.google.com/drive/u/0/folders/1Pmsm2Wg0C7uQeaDSMzd0JKSkzCQFPx2i)
+   - [Google Drive Folder](https://drive.google.com/drive/u/0/folders/1Pmsm2Wg0C7uQeaDSMzd0JKSkzCQFPx2i)
 
 More resources to be added as project progresses
