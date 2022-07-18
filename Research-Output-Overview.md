@@ -15,7 +15,8 @@ This page will house all the research done by the Internship team.  It's current
 
 #### In Progress Research
 
-- [Research Plan 1: Name of Plan]()
+- [Research Plan 001: Stakeholder Alignment Interview (Goals and Objectives)](Stakeholder-Alignment-Interviews)
+- [Research Plan 002: Name of Plan]()
 
 
 ---
