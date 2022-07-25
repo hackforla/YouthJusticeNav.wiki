@@ -43,4 +43,4 @@ This page will house all the research done by the Internship team.  It's current
 
 ---
 ### Related Wiki Pages
-- [Research Home page](Research)
+- [Research Home page](https://github.com/hackforla/YouthJusticeNav/wiki/Researcher)
