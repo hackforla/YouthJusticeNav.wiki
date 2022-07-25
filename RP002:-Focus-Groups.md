@@ -1,4 +1,4 @@
-# [Name of Research]
+# Focus Groups
 
 ## Research Date: 
 
