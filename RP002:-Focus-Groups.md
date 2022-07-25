@@ -33,4 +33,4 @@
 
 ---
 ### Related Wiki Pages
-- [Research Home page](Research)
+- [Research Home page](https://github.com/hackforla/YouthJusticeNav/wiki/Researcher)
