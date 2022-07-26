@@ -13,7 +13,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP007]()
+- Label: [Feature: RP007](https://github.com/hackforla/YouthJusticeNav/labels/Research%3A%20RP007)
 
 ## Outstanding task items
 
