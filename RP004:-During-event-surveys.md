@@ -1,4 +1,4 @@
-# [Name of Research]
+# During event surveys
 
 ## Research Date: 
 
@@ -13,7 +13,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Research: RP004](https://github.com/hackforla/YouthJusticeNav/labels/Research%3A%20RP004)
 
 ## Outstanding task items
 
@@ -33,4 +33,4 @@
 
 ---
 ### Related Wiki Pages
-- [Research Home page](Research)
+- [Research Home page](Researcher)
