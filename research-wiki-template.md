@@ -16,7 +16,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Research: RP ]()
 
 ## Outstanding task items
 
