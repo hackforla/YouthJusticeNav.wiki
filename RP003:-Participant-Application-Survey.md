@@ -1,4 +1,4 @@
-# [Name of Research]
+# Participant Application Survey
 
 ## Research Date: 
 
