@@ -7,8 +7,13 @@
 ### Question
 
 ### Purpose
+The purpose of the end of day surveys is:
+* to get feedback at the end of each day of the collabathon 
+* to help understand what worked and what can be improved
+
 
 ### Methods
+The short survey will consist of self-report multiple choice and/or Likert-type responses.
 
 ## Current Status
 
