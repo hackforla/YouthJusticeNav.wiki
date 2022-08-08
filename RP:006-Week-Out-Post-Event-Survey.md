@@ -1,4 +1,4 @@
-# [Week Out Post Event Survey]
+# Week Out Post Event Survey
 
 ## Research Date: 
 
