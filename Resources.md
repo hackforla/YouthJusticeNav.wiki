@@ -41,7 +41,7 @@ Information from UCLA & GGU
 1. Content being developed for the website
    - [Google Drive Folder](https://drive.google.com/drive/u/0/folders/1Pmsm2Wg0C7uQeaDSMzd0JKSkzCQFPx2i)
    - [YJN: Content audit](https://docs.google.com/spreadsheets/d/1rCHvpNmebrwYd_4AMZJdoK0PdZliQFr-deZ0NmaAsBU/edit#gid=0)
-1. Websites with info on juvinille law
+1. Other websites with info on juvenile law
    - [youth law center](https://www.ylc.org/navigate-juvenile-justice-law/)
 
 More resources to be added as project progresses
