@@ -40,8 +40,8 @@ Information from UCLA & GGU
    * Research Paper - [Guidelines for Attorneys Representing Youth in The Los Angeles Juvenile Delinquency Court](https://drive.google.com/file/d/1_Sb84cJ8sAIqPCfftJutQ_LlQl1iZaqo/view?usp=sharing)
 1. Content being developed for the website
    - [Google Drive Folder](https://drive.google.com/drive/u/0/folders/1Pmsm2Wg0C7uQeaDSMzd0JKSkzCQFPx2i)
-   - [YJN: Content audit](https://docs.google.com/spreadsheets/d/1rCHvpNmebrwYd_4AMZJdoK0PdZliQFr-deZ0NmaAsBU/edit#gid=0
-)
-
+   - [YJN: Content audit](https://docs.google.com/spreadsheets/d/1rCHvpNmebrwYd_4AMZJdoK0PdZliQFr-deZ0NmaAsBU/edit#gid=0)
+1. Websites with info on juvinille law
+   - [youth law center](https://www.ylc.org/navigate-juvenile-justice-law/)
 
 More resources to be added as project progresses
