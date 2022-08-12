@@ -11,11 +11,6 @@
 - [Research Plan 006: Week out post-event survey](https://github.com/hackforla/YouthJusticeNav/wiki/RP:006-Week-Out-Post-Event-Survey)
 - [Research Plan 007: Internal Evaluation Survey](https://github.com/hackforla/YouthJusticeNav/wiki/RP:007-Internal-Evaluation-Survey)
 
-### Related but under a different overview
-- Research Plan Wiki Page
-
-
 ---
-Related Wiki Pages
-* [Research Home page]
-* [Research Output Overview]
+### Related Wiki Pages
+- [Research Home page](Researcher)
