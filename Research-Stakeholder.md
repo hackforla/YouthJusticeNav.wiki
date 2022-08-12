@@ -9,8 +9,6 @@
 ### Related but under a different overview
 - Research Plan Wiki Page
 
-
 ---
 Related Wiki Pages
-* [Research Home page]
-* [Research Output Overview]
+- [Research Home page](Researcher)
