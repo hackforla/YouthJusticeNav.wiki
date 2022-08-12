@@ -4,8 +4,7 @@
 * Placeholder for roadmap link
 
 #### Individual research plans
-* Placeholder for Research Plan Wiki Page
-* Placeholder for Research Plan Wiki Page
+- [Research Plan 001: Stakeholder Alignment Interview (Goals and Objectives)](https://github.com/hackforla/YouthJusticeNav/wiki/RP001:-Stakeholder-Alignment-Interviews)
 
 ### Related but under a different overview
 - Research Plan Wiki Page
