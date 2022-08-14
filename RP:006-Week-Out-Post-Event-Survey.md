@@ -9,10 +9,16 @@
 ## Summary of Research 
 
 ### Question
+What was the experience of the participants of the collabathon?
 
 ### Purpose
+The purpose of this Week Out Post Event Survey is to gather information about the efficacy and execution of the collabathon once participants have had time to reflect on the event:
+*What was the experience of the participant?
+*How effective was the time spent during the collabathon?
+*What could be improved?
 
 ### Methods
+This survey will consist of multiple choice items and short answer questions.
 
 ## Current Status
 
