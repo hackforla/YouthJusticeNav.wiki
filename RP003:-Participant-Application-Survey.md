@@ -9,10 +9,16 @@
 ## Summary of Research 
 
 ### Question
+- Who is interested in participating in the collabathon?
+- Why are they interested in the participating in the collabathon?
+- What prior experience do potential participants have?
+- When are potential participants available?
 
 ### Purpose
+- The purpose of the survey is to collect demographic information, contact information, current and past experience in product building, explanation on why they want to participate, and the availability of potential collabathon participants?
 
 ### Methods
+- To answer the research questions, we will administer an application survey to collect information about potential participants, their past work experiences, intentions with participating, and availability.
 
 ## Current Status
 
