@@ -9,10 +9,13 @@
 ## Summary of Research 
 
 ### Question
+- What do our stakeholders want to achieve during the collabathon?
 
 ### Purpose
+-The purpose of this research is to understand the intention and expectations of the collabathon.
 
 ### Methods
+-To answer the research question, we will conducted semi-instructed interviews with our stakeholders.
 
 ## Current Status
 
