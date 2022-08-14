@@ -9,7 +9,7 @@
 ## Summary of Research 
 
 ### Question
-How productive and effective was this day of the callabothon.
+How productive and effective was this day of the collabothon.
 
 ### Purpose
 The purpose of the end of day surveys is:
