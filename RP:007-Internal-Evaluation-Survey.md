@@ -9,10 +9,15 @@
 ## Summary of Research 
 
 ### Question
+How effective was the collabathon from the stakeholder and other internal perspective?
 
 ### Purpose
+The purpose of this project is to assess the efficacy and execution of the collabathon to:
+*Identify strengths and weaknesses
+*Assess progress on collabathon product(s)
 
 ### Methods
+Survey will use multiple choice items and short answer responses.
 
 ## Current Status
 
