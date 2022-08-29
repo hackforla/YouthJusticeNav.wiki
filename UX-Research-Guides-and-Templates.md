@@ -7,7 +7,7 @@
 
 ### Template issues
 - [Research: Roadmap](https://github.com/hackforla/YouthJusticeNav/issues/new?assignees=&labels=&template=research--roadmap.md&title=YJN%3A+Research+Roadmap+%5Bname+of+type%5D) The start of a new roadmap - WIP
-- [Research: Setup Structure] The prework before a new research plan
+- [Research: Setup Structure](https://github.com/hackforla/YouthJusticeNav/issues/new?assignees=&labels=epic%2C+feature%3A+research%2C+milestone%3A+missing%2C+Role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--setup-structure.md&title=YJN%3A+Research+Structure+for+%5Bname+of+research%5D) The prework before a new research plan - WIP
 - [Research: Update] Guides you through updating the wiki with the research project info
 
 
