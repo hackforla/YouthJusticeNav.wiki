@@ -8,14 +8,18 @@
 
 ## Summary of Research 
 
-### Question
-- What do our stakeholders want to achieve during the collabathon?
+### Questions
+- How involved (quantity)
+- How they can support (expertise, financial, connections, marketing/word of mouth, etc.)
+- what are their goals for the site
+- what kind of timeline do they expect to site to be built in
+- how do they think the work is being done
 
 ### Purpose
-- The purpose of these interviews is to understand the stakeholders' intentions and expectations of the collabathon.
+- The purpose of these interviews is to understand the stakeholders' intentions and expectations for supporting the collection and publication of crowdsourced content, and to make recommendations for the project, the collabathon and future website.
 
 ### Methods
-- To answer the research question, we will conducted interviews with our stakeholders.
+- To answer the research question, we will create mix methods questions and conduct interviews with our stakeholders.  
 
 ## Current Status
 
