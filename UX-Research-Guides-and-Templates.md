@@ -3,7 +3,7 @@
 ### Template
 * [WIKI Template for Research](https://github.com/hackforla/YouthJusticeNav/wiki/research-wiki-template)
 * [WIKI template for Research Roadmap](https://github.com/hackforla/YouthJusticeNav/wiki/research-roadmap-wiki-template)
-* [YJN: Template: Report Template]
+* [YJN: Template: Report Template](https://docs.google.com/document/d/1y23OKH4FKwbWfwqIvdR4g33qxDiMV1lyimYb13X81l0/template/preview)
 
 #### Hack for LA Guides (all wip)
 * [Create a Guide: Synthesizing Research](https://github.com/hackforla/UI-UX/issues/46)
