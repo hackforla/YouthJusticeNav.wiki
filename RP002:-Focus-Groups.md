@@ -11,7 +11,7 @@
 ### Question
 - What materials and resources are needed for collabathon participants?
 - What are the expectations of the collabathon participants?
-- Does participating appeal to you?
+- Does participating still appeal to you?
 
 ### Purpose
 The purpose of the focus groups are to find out
