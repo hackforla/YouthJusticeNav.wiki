@@ -11,12 +11,17 @@
 ### Question
 - What materials and resources are needed for collabathon participants?
 - What are the expectations of the collabathon participants?
+- Does participating appeal to you?
 
 ### Purpose
-- The purpose of the focus groups are to learn what collabathon participants need and expect in order to successful participant in the collabathon.
+The purpose of the focus groups are to find out
+1. If our collabathon kit will adequately support the participants in the collabathon or if it needs additional work.  
+1. If our application needs more qualifiers.
 
 ### Methods
-- We will answer these research questions by conducting focus groups with potential collabathon participants.
+We will answer these research questions by 
+1. Creating an application form (possibly revising one that exists)
+1. Conducting focus groups with potential collabathon participants.
 
 ## Current Status
 
