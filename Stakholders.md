@@ -15,17 +15,17 @@
 - [Stakeholder](https://github.com/hackforla/YouthJusticeNav/wiki/Research-Stakeholder)
 - [Collabathon](https://github.com/hackforla/YouthJusticeNav/wiki/Research:-Collabathon)
 
-### 🗄️ Project Resources
-- Sitemap and Information Architecture
-  - Prior list of Areas and subsections in our [Figma, sitemap](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs?node-id=360%3A2859)
-  - New Low-Fi draft of info architecture (as of August 26, 2022)
+### Site URLs and Info Architecture
+- YouthJusticeNavigator.org
+  - Prior information Architecture [Figma, sitemap](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs?node-id=360%3A2859)
+- Draft exploration for new info architecture prior to redesign
+  - New Low-Fi draft of info architecture (as of August 26, 2022) [Edit](https://sites.google.com/d/1WXPOrvNHCfQW6juwn4uBNeMaSQw_bNj2/p/1_G3dZpjLhN4AZjA-IOMfIUWSxymPrV4U/edit) | [View](https://sites.google.com/hackforla.org/youth-justice-nav/home)
+
 - Glossary 
   - spreadsheet or document
   - [currently on website](https://www.youthjusticenavigator.org/glossary)
-- HfLA YJN website team
 
-
-### Additional Information
+### 🗄️ Additional Information
 This is info that will not be on the website, but has informed the work being done
 - [Information store, wiki](Resources) out of date version on the wiki
 - [Information store, spreadsheet](https://docs.google.com/spreadsheets/d/1QmUlCivtBkEicOL4MLegnn4NwmdhU3D6aur3exNfF44/) - work in progress, has everything the wiki has, and more.
