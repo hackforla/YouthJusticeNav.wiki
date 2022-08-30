@@ -11,6 +11,12 @@ Stakeholder meetings Every other Friday at 3:00 PM PST via Zoom
 
 ### Project Resources
 - List of Areas and subsections can be found in our [Figma, sitemap](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs?node-id=360%3A2859)
+- Glossary 
+  - spreadsheet or document
+  - [currently on website](https://www.youthjusticenavigator.org/glossary)
+- HfLA YJN website team
+  - [wiki page](https://github.com/hackforla/YouthJusticeNav/wiki/The-Team)
+  -   - [currently on website](https://www.youthjusticenavigator.org/project-team)
 
 ### Additional Information
 This is info that will not be on the website, but has informed the work being done
