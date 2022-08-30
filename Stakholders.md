@@ -26,7 +26,7 @@
   - spreadsheet or document
   - [currently on website](https://www.youthjusticenavigator.org/glossary)
 - Legal content
-  - [Stakeholders YJN Google drive](https://drive.google.com/drive/folders/1Pmsm2Wg0C7uQeaDSMzd0JKSkzCQFPx2i?usp=sharing)
+  - [Stakeholders Know Your Rights Google drive](https://drive.google.com/drive/folders/1Pmsm2Wg0C7uQeaDSMzd0JKSkzCQFPx2i?usp=sharing)
 
 ### 🗄️ Additional Information
 This is info that will not be on the website, but has informed the work being done
