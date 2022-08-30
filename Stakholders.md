@@ -17,9 +17,11 @@
 
 ### 💻 Site URLs and Info Architecture
 - YouthJusticeNavigator.org
+  - Research with Stakeholders and Youth that informed the first design
   - Prior information Architecture [Figma, sitemap](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs?node-id=360%3A2859)
 - Draft exploration for new info architecture prior to redesign
   - New Low-Fi draft of info architecture (as of August 26, 2022) [Edit](https://sites.google.com/d/1WXPOrvNHCfQW6juwn4uBNeMaSQw_bNj2/p/1_G3dZpjLhN4AZjA-IOMfIUWSxymPrV4U/edit) | [View](https://sites.google.com/hackforla.org/youth-justice-nav/home)
+
 
 ### 📁 Site Content
 - Glossary 
@@ -34,3 +36,4 @@ This is info that will not be on the website, but has informed the work being do
 - [Information store, spreadsheet](https://docs.google.com/spreadsheets/d/1QmUlCivtBkEicOL4MLegnn4NwmdhU3D6aur3exNfF44/) - work in progress, has everything the wiki has, and more.
 - Design Inspiration
   - 
+
