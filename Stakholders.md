@@ -4,10 +4,9 @@
 - To reach the product team: youthjusticenav@hackforla.org
 - To reach Bonnie: bonnie@hackforla.org (already included in product team)
 
-### Meetings
-Stakeholder meetings Every other Friday at 3:00 PM PST via Zoom
-
-### 📅 Agendas
+### 📅 Meetings & Agendas
+- Stakeholder meetings Every other Friday at 3:00 PM PST via Zoom
+- Agenda documents
 
 ### 📑 Research we are doing
 - [Stakeholder](https://github.com/hackforla/YouthJusticeNav/wiki/Research-Stakeholder)
