@@ -1,5 +1,9 @@
 # Stakeholders
 
+### HfLA YJN team contact info
+- To reach the product team: youthjusticenav@hackforla.org
+- To reach Bonnie: bonnie@hackforla.org (already included in product team)
+
 ### Meetings
 Stakeholder meetings Every other Friday at 3:00 PM PST via Zoom
 
