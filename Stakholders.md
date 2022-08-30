@@ -21,9 +21,12 @@
 - Draft exploration for new info architecture prior to redesign
   - New Low-Fi draft of info architecture (as of August 26, 2022) [Edit](https://sites.google.com/d/1WXPOrvNHCfQW6juwn4uBNeMaSQw_bNj2/p/1_G3dZpjLhN4AZjA-IOMfIUWSxymPrV4U/edit) | [View](https://sites.google.com/hackforla.org/youth-justice-nav/home)
 
+### Site Content
 - Glossary 
   - spreadsheet or document
   - [currently on website](https://www.youthjusticenavigator.org/glossary)
+- Legal content
+  - [Stakeholders YJN Google drive](https://drive.google.com/drive/folders/1Pmsm2Wg0C7uQeaDSMzd0JKSkzCQFPx2i?usp=sharing)
 
 ### 🗄️ Additional Information
 This is info that will not be on the website, but has informed the work being done
