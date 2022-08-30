@@ -7,7 +7,7 @@
 ### Meetings
 Stakeholder meetings Every other Friday at 3:00 PM PST via Zoom
 
-### Agendas
+### 📅 Agendas
 
 ### 📑 Research we are doing
 - [Stakeholder](https://github.com/hackforla/YouthJusticeNav/wiki/Research-Stakeholder)
