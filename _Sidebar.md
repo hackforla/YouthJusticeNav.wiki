@@ -1,6 +1,9 @@
 ## Introduction
 [About the Project](Home)
 
+## Stakeholders
+[Dashboard](Stakholders)
+
 ## Our Team
 [Joining the Team](Joining-the-Team)
 
