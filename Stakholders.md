@@ -1,6 +1,6 @@
 # Stakeholders
 
-### HfLA YJN team contact info
+### 📧 HfLA YJN team contact info
 - To reach the product team: youthjusticenav@hackforla.org
 - To reach Bonnie: bonnie@hackforla.org (already included in product team)
 
