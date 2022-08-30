@@ -32,3 +32,5 @@
 This is info that will not be on the website, but has informed the work being done
 - [Information store, wiki](Resources) out of date version on the wiki
 - [Information store, spreadsheet](https://docs.google.com/spreadsheets/d/1QmUlCivtBkEicOL4MLegnn4NwmdhU3D6aur3exNfF44/) - work in progress, has everything the wiki has, and more.
+- Design Inspiration
+  - 
