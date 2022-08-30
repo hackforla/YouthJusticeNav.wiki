@@ -20,7 +20,7 @@ Stakeholder meetings Every other Friday at 3:00 PM PST via Zoom
   - [currently on website](https://www.youthjusticenavigator.org/glossary)
 - HfLA YJN website team
   - [wiki page](https://github.com/hackforla/YouthJusticeNav/wiki/The-Team)
-  -   - [currently on website](https://www.youthjusticenavigator.org/project-team)
+  - [currently on website](https://www.youthjusticenavigator.org/project-team)
 
 ### Additional Information
 This is info that will not be on the website, but has informed the work being done
