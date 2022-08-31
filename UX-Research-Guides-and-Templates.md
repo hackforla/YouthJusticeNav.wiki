@@ -7,7 +7,7 @@
   - [YJN: WIKI template: Research Roadmap](https://github.com/hackforla/YouthJusticeNav/wiki/research-roadmap-wiki-template)
   - [YJN: Document Template: Research Roadmap](https://docs.google.com/document/d/1rIq_s2ggjDfPuGhFP_fjoY2SnWzzEoipNZ7RrqITpcY/template/preview)
 - Other
-  - [YJN: Document Template: Report Template](https://docs.google.com/document/d/1y23OKH4FKwbWfwqIvdR4g33qxDiMV1lyimYb13X81l0/template/preview)
+  - [YJN: Document Template: Report Template](https://docs.google.com/document/d/1rDmXOXfpfXqJ0O7i5bqLRi5IrADp1Fal6z-x4ysUCbs/template/preview)
 
 ### Template issues
 - [Research: Roadmap](https://github.com/hackforla/YouthJusticeNav/issues/new?assignees=&labels=&template=research--roadmap.md&title=YJN%3A+Research+Roadmap+%5Bname+of+type%5D) The start of a new roadmap - WIP
