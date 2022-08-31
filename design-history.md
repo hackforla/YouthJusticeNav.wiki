@@ -3,6 +3,15 @@
 ## Process
 
 ### Engaged with Youth
-- [Youth Preferences on logo design](https://drive.google.com/file/d/1lYjKmgZu-9NV4wKGB97HWVC_Eo1CyA8o/view?usp=sharing)
+#### Website
 - [Youth Survey on website preferences](https://docs.google.com/document/d/1wFlHRIs-a-8iCby6pl7wPxQH0OcMViH5eIKXcRrO0lY)
   - Details
+
+#### Logo
+ - [Youth Logo Preferences](https://drive.google.com/file/d/1lYjKmgZu-9NV4wKGB97HWVC_Eo1CyA8o/view?usp=sharing)
+ - [YJN Logo Sketches](https://drive.google.com/file/d/1call5PnlmkqK6spKDUH3k6FnhnOU2E_Q/view?usp=sharing)
+ - [YJN Logo Exploration](https://drive.google.com/file/d/1TLa_WqQkYOvSte86w1MXDxHZsRmv-Kiz/view?usp=sharing)
+ - [YJN Logo Options - V1](https://drive.google.com/file/d/1HTty3_1YES8P6AtAAGrmBeNhacPkng1R/view?usp=sharing)
+ - [YJN Logo Options - V2](https://drive.google.com/file/d/1ws77CTH6DQ0dgG3GqFgYMNa9KmuWnQkP/view?usp=sharing)
+ - [YJN Top 2 Logos + Color Palette Vote](https://drive.google.com/file/d/1PTmvUf1Rwe_Q6BguK6FWOfXAPb0oBhLe/view?usp=sharing)
+ - [YJN Final Logos & Color](https://drive.google.com/file/d/1jvugF08qzMZ83pWQswnzO28p7WUP9gcc/view?usp=sharing)
