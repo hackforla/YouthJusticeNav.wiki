@@ -1,7 +1,8 @@
 ### Collabathon Research assets
 
 #### Roadmap
-* Placeholder for roadmap link
+* [Placeholder for roadmap link]
+* [Issue where it's being worked on](https://github.com/hackforla/YouthJusticeNav/issues/94)
 
 #### Individual research plans
 - [Research Plan 008: Participant Application Survey 2]
