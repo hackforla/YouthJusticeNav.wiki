@@ -7,6 +7,8 @@
 - [Youth Survey on website preferences](https://docs.google.com/document/d/1wFlHRIs-a-8iCby6pl7wPxQH0OcMViH5eIKXcRrO0lY)
 #### Logo
  - [Youth Logo Preferences](https://drive.google.com/file/d/1lYjKmgZu-9NV4wKGB97HWVC_Eo1CyA8o/view?usp=sharing)
+
+#### Logo Design Process
  - [YJN Logo Sketches](https://drive.google.com/file/d/1call5PnlmkqK6spKDUH3k6FnhnOU2E_Q/view?usp=sharing)
  - [YJN Logo Exploration](https://drive.google.com/file/d/1TLa_WqQkYOvSte86w1MXDxHZsRmv-Kiz/view?usp=sharing)
  - [YJN Logo Options - V1](https://drive.google.com/file/d/1HTty3_1YES8P6AtAAGrmBeNhacPkng1R/view?usp=sharing)
