@@ -3,15 +3,15 @@
 ## Process
 
 ### Engaged with Youth
-#### Website
-- [Youth Survey on website preferences](https://docs.google.com/document/d/1wFlHRIs-a-8iCby6pl7wPxQH0OcMViH5eIKXcRrO0lY)
-- Interns were given the following prompt: 
+#### Website & Logo
+- Interns were given the following prompts: 
   - What is your Favorite site to learn things and why
   - What side do you find to be authoritative and still accessible
   - What site that has your favorite design
   - What is your favorite site to search for information and why. 
   - How do you search or know what to type for information/search query?
   - Please provide 3-5 favorite logo designs
+- [Results from Youth on preferences](https://docs.google.com/document/d/1wFlHRIs-a-8iCby6pl7wPxQH0OcMViH5eIKXcRrO0lY)
 
 #### Logo
  - [Youth Logo Preferences](https://drive.google.com/file/d/1lYjKmgZu-9NV4wKGB97HWVC_Eo1CyA8o/view?usp=sharing)
