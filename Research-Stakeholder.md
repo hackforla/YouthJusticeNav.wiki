@@ -1,7 +1,9 @@
 ### Stakeholder Research assets
 
 #### Roadmap
-* Placeholder for roadmap link
+* [Placeholder for roadmap link]
+* [Issue where it's being worked on](https://github.com/hackforla/YouthJusticeNav/issues/95)
+
 
 #### Individual research plans
 - [Research Plan 001: Stakeholder Alignment Interview (Goals and Objectives)](https://github.com/hackforla/YouthJusticeNav/wiki/RP001:-Stakeholder-Alignment-Interviews)
