@@ -15,12 +15,15 @@
 - [Stakeholder](https://github.com/hackforla/YouthJusticeNav/wiki/Research-Stakeholder)
 - [Collabathon](https://github.com/hackforla/YouthJusticeNav/wiki/Research:-Collabathon)
 
-### 💻 Site URLs and Info Architecture
-- YouthJusticeNavigator.org
+### 💻 Site URLs / Info Architecture / Logo
+- [YouthJusticeNavigator.org](https://www.youthjusticenavigator.org/)
   - Research with Stakeholders and Youth that informed the first design
   - Prior information Architecture [Figma, sitemap](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs?node-id=360%3A2859)
 - Draft exploration for new info architecture prior to redesign
   - New Low-Fi draft of info architecture (as of August 26, 2022) [Edit](https://sites.google.com/d/1WXPOrvNHCfQW6juwn4uBNeMaSQw_bNj2/p/1_G3dZpjLhN4AZjA-IOMfIUWSxymPrV4U/edit) | [View](https://sites.google.com/hackforla.org/youth-justice-nav/home)
+- Logo & design
+  - [Logo & design, current](design-current) 
+  - [Logo & design, history](design-history)
 
 
 ### 📁 Site Content
