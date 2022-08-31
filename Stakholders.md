@@ -23,7 +23,7 @@
   - New Low-Fi draft of info architecture (as of August 26, 2022) [Edit](https://sites.google.com/d/1WXPOrvNHCfQW6juwn4uBNeMaSQw_bNj2/p/1_G3dZpjLhN4AZjA-IOMfIUWSxymPrV4U/edit) | [View](https://sites.google.com/hackforla.org/youth-justice-nav/home)
 - Logo & design
   - [Logo & design, current](https://github.com/hackforla/YouthJusticeNav/wiki/Design:-Current) 
-  - [Logo & design, history](https://github.com/hackforla/YouthJusticeNav/wiki/Design:-Current)
+  - [Logo & design, history](https://github.com/hackforla/YouthJusticeNav/wiki/Design:-History)
 
 
 ### 📁 Site Content
