@@ -1,9 +1,13 @@
 # UX Research Guides and Templates for YJN Project
 
 ### UX Research Guides and Templates
-* [WIKI Template for Research](https://github.com/hackforla/YouthJusticeNav/wiki/research-wiki-template)
-* [WIKI template for Research Roadmap](https://github.com/hackforla/YouthJusticeNav/wiki/research-roadmap-wiki-template)
-* [YJN: Template: Report Template](https://docs.google.com/document/d/1y23OKH4FKwbWfwqIvdR4g33qxDiMV1lyimYb13X81l0/template/preview)
+- Research Plan
+  - [WIKI Template for Research Plan](https://github.com/hackforla/YouthJusticeNav/wiki/research-wiki-template)
+- Research Roadmap
+  - [YJN: WIKI template: Research Roadmap](https://github.com/hackforla/YouthJusticeNav/wiki/research-roadmap-wiki-template)
+  - [YJN: Document Template: Research Roadmap]
+- Other
+  - [YJN: Template: Report Template](https://docs.google.com/document/d/1y23OKH4FKwbWfwqIvdR4g33qxDiMV1lyimYb13X81l0/template/preview)
 
 ### Template issues
 - [Research: Roadmap](https://github.com/hackforla/YouthJusticeNav/issues/new?assignees=&labels=&template=research--roadmap.md&title=YJN%3A+Research+Roadmap+%5Bname+of+type%5D) The start of a new roadmap - WIP
