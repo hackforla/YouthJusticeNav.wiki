@@ -44,5 +44,10 @@
    </details>
  
 ### Finalized Logo Color Palette and Design
- - [YJN Top 2 Logos + Color Palette Vote](https://drive.google.com/file/d/1PTmvUf1Rwe_Q6BguK6FWOfXAPb0oBhLe/view?usp=sharing)
+ - <details>
+   <summary>YJN Top 2 Logos + Color Palette Vote</summary>
+
+   ![YJN Top 2 Logos + Color Palette Vote](https://user-images.githubusercontent.com/75643389/187970594-bf33f22d-71a0-42be-81a2-6a14f4e9c487.png)
+   </details>
+ 
  - [YJN Final Logos & Color](https://drive.google.com/file/d/1jvugF08qzMZ83pWQswnzO28p7WUP9gcc/view?usp=sharing)
