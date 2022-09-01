@@ -9,7 +9,11 @@
 
 ### 📅 Meetings & Agendas
 - Stakeholder meetings Every other Friday at 3:00 PM PST via Zoom
-- Agenda documents
+- Agendas
+  - Depreciated
+    - [Youth Justice Nav Weekly Check In Running Agenda](https://docs.google.com/document/d/1kjvSHpBi8yEJxP25Pdr9XuMniUT99JLFABMp5YCusSA/edit#)
+  - Current
+    - [Shared Folder with Agendas](https://drive.google.com/drive/folders/1VloufOowR6cJKcCIZzTYB6sOq7k0jaXy?usp=sharing)
 
 ### 📑 Research we are doing
 - [Stakeholder](https://github.com/hackforla/YouthJusticeNav/wiki/Research-Stakeholder)
