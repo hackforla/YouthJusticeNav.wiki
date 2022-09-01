@@ -18,14 +18,19 @@
       ![Youth Logo Preferences](https://user-images.githubusercontent.com/75643389/187966307-da406470-47a9-405f-b739-7be749e543f8.png)
       </details>
 
-#### Logo Design Iterations
+### Created Logo Design Iterations
  - <details>
    <summary>YJN Logo Sketches</summary>
 
    ![YJN Logo Sketches - 1](https://user-images.githubusercontent.com/75643389/187967646-2b9c9da0-62ad-4015-a743-eeb59de58f4e.png)
    </details>
 
- - [YJN Logo Exploration](https://drive.google.com/file/d/1TLa_WqQkYOvSte86w1MXDxHZsRmv-Kiz/view?usp=sharing)
+ - <details>
+   <summary>YJN Logo Exploration</summary>
+
+   ![YJN Logo Exploration - V2](https://user-images.githubusercontent.com/75643389/187968622-837ec7ff-8550-454c-8fbb-ffc30bd12dcd.jpg)
+   </details>
+   
  - [YJN Logo Options - V1](https://drive.google.com/file/d/1HTty3_1YES8P6AtAAGrmBeNhacPkng1R/view?usp=sharing)
  - [YJN Logo Options - V2](https://drive.google.com/file/d/1ws77CTH6DQ0dgG3GqFgYMNa9KmuWnQkP/view?usp=sharing)
  - [YJN Top 2 Logos + Color Palette Vote](https://drive.google.com/file/d/1PTmvUf1Rwe_Q6BguK6FWOfXAPb0oBhLe/view?usp=sharing)
