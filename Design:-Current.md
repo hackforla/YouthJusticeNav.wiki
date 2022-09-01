@@ -1,6 +1,7 @@
 # Design Current
 
-### Color Pallete
+### Color Palette
+![YJNcolorpallette](https://user-images.githubusercontent.com/75643389/187972778-eb721378-370e-48ba-92b1-b0dd8e33a204.png)
 
 ### Website
 
@@ -11,4 +12,4 @@
 
 
 ### Logo
- - [Final Logo](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs?node-id=5%3A13)
+![finallogoscreenshot](https://user-images.githubusercontent.com/75643389/187973813-1fd77020-6890-44a4-b6a3-83c69d8cb743.png)
