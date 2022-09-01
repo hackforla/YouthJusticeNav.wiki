@@ -31,7 +31,12 @@
    ![YJN Logo Exploration - V2](https://user-images.githubusercontent.com/75643389/187968622-837ec7ff-8550-454c-8fbb-ffc30bd12dcd.jpg)
    </details>
    
- - [YJN Logo Options - V1](https://drive.google.com/file/d/1HTty3_1YES8P6AtAAGrmBeNhacPkng1R/view?usp=sharing)
+ - <details>
+   <summary>YJN Logo Options - V1</summary>
+   
+   ![YJN Logo Options - V1](https://user-images.githubusercontent.com/75643389/187969170-70329edd-6980-4475-95fd-21f22663cca3.png)
+   </details>
+
  - [YJN Logo Options - V2](https://drive.google.com/file/d/1ws77CTH6DQ0dgG3GqFgYMNa9KmuWnQkP/view?usp=sharing)
  - [YJN Top 2 Logos + Color Palette Vote](https://drive.google.com/file/d/1PTmvUf1Rwe_Q6BguK6FWOfXAPb0oBhLe/view?usp=sharing)
  - [YJN Final Logos & Color](https://drive.google.com/file/d/1jvugF08qzMZ83pWQswnzO28p7WUP9gcc/view?usp=sharing)
