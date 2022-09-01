@@ -12,7 +12,11 @@
   - How do you search or know what to type for information/search query?
   - Please provide 3-5 favorite logo designs
 - [Collaborative document where Youth recorded their preferences](https://docs.google.com/document/d/1wFlHRIs-a-8iCby6pl7wPxQH0OcMViH5eIKXcRrO0lY)
-  - [A compilation of the Youth Logo Preferences](https://drive.google.com/file/d/1lYjKmgZu-9NV4wKGB97HWVC_Eo1CyA8o/view?usp=sharing)
+    <details>
+    <summary>A compilation of the Youth Logo Preferences</summary>
+
+    ![Youth Logo Preferences](https://user-images.githubusercontent.com/75643389/187966307-da406470-47a9-405f-b739-7be749e543f8.png)
+    </details>
 
 #### Logo Design Iterations
  - [YJN Logo Sketches](https://drive.google.com/file/d/1call5PnlmkqK6spKDUH3k6FnhnOU2E_Q/view?usp=sharing)
