@@ -3,6 +3,9 @@
 ### Color Palette
 ![YJNcolorpallette](https://user-images.githubusercontent.com/75643389/187972778-eb721378-370e-48ba-92b1-b0dd8e33a204.png)
 
+### Logo
+![finallogoscreenshot](https://user-images.githubusercontent.com/75643389/187973813-1fd77020-6890-44a4-b6a3-83c69d8cb743.png)
+
 ### Website
 
 #### Menu
@@ -12,5 +15,4 @@
 ![YJNpagesscrnsht](https://user-images.githubusercontent.com/75643389/187978111-e9235b9e-7400-42d7-9f52-28af29d8bf0d.png)
 
 
-### Logo
-![finallogoscreenshot](https://user-images.githubusercontent.com/75643389/187973813-1fd77020-6890-44a4-b6a3-83c69d8cb743.png)
+
