@@ -9,6 +9,7 @@
 ![image](https://user-images.githubusercontent.com/37763229/187799050-0996ef9c-f6c3-4128-baf0-e4f8369a98de.png)
 
 #### Pages
+![YJNpagesscrnsht](https://user-images.githubusercontent.com/75643389/187978111-e9235b9e-7400-42d7-9f52-28af29d8bf0d.png)
 
 
 ### Logo
