@@ -50,4 +50,8 @@
    ![YJN Top 2 Logos + Color Palette Vote](https://user-images.githubusercontent.com/75643389/187970594-bf33f22d-71a0-42be-81a2-6a14f4e9c487.png)
    </details>
  
- - [YJN Final Logos & Color](https://drive.google.com/file/d/1jvugF08qzMZ83pWQswnzO28p7WUP9gcc/view?usp=sharing)
+ - <details>
+   <summary>YJN Final Logos & Color</summary>
+  
+   ![YJN Final Logos   Color](https://user-images.githubusercontent.com/75643389/187970998-6c450505-51f0-43d6-88d6-b3f96a1d55c4.png)
+   </details>
