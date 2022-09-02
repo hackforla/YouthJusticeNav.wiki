@@ -4,7 +4,7 @@
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Collabathon](https://github.com/hackforla/YouthJusticeNav/wiki/Research:-Collabathon)
-- Roadmap document: [YJN: Research Roadmap: Collabathon]
+- Roadmap document: [YJN: Research Roadmap: Collabathon](https://docs.google.com/document/d/1rGq32fnk14YNd38yCMg8JrD7ij5imzxuI53iMRtoLFY)
 
 ## Summary of Research 
 
