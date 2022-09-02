@@ -1,7 +1,7 @@
 ### Stakeholder Research assets
 
 #### Roadmap
-* [Placeholder for roadmap link]
+* [Research Roadmap](https://docs.google.com/document/d/1rGq32fnk14YNd38yCMg8JrD7ij5imzxuI53iMRtoLFY/
 * [Issue where it's being worked on](https://github.com/hackforla/YouthJusticeNav/issues/95)
 
 
