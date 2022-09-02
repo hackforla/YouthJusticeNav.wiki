@@ -1,7 +1,7 @@
 ### Collabathon Research assets
 
 #### Roadmap
-* [YJN: Research Roadmap: Collabathon] (https://docs.google.com/document/d/100jrAKq5BHxTpDC6EfVUZivEleppI9cbG9aGe7p-2oc/edit#heading=h.kcanqw1ik794)
+* [YJN: Research Roadmap: Collabathon](https://docs.google.com/document/d/100jrAKq5BHxTpDC6EfVUZivEleppI9cbG9aGe7p-2oc/edit#heading=h.kcanqw1ik794)
 * [Issue where it's being worked on](https://github.com/hackforla/YouthJusticeNav/issues/94)
 
 #### Individual research plans
