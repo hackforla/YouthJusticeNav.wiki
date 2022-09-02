@@ -25,7 +25,7 @@
   - Prior information Architecture [Figma, sitemap](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs?node-id=360%3A2859)
 - Draft exploration for new info architecture prior to redesign
   - New Low-Fi draft of info architecture (as of August 26, 2022) [Edit](https://sites.google.com/d/1WXPOrvNHCfQW6juwn4uBNeMaSQw_bNj2/p/1_G3dZpjLhN4AZjA-IOMfIUWSxymPrV4U/edit) | [View](https://sites.google.com/hackforla.org/youth-justice-nav/home)
-- Logo & Website design and color pallet
+- Logo & Website design and color palette
   - [Design, current](https://github.com/hackforla/YouthJusticeNav/wiki/Design:-Current) 
   - [Design, history](https://github.com/hackforla/YouthJusticeNav/wiki/Design:-History)
 
