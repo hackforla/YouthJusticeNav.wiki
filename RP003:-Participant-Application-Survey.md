@@ -15,7 +15,7 @@
 - When are potential participants available?
 
 ### Purpose
-- The purpose of the survey is to collect demographic information, contact information, current and past experience in product building, explanation on why they want to participate, and the availability of potential collabathon participants?
+- The goal of this survey is to collect information to select candidates for the Focus Groups and to determine if we need to change the Applicant Survey to achieve Collabathon  Goals.
 
 ### Methods
 - To answer the research questions, we will administer an application survey to collect information about potential participants, their past work experiences, intentions with participating, and availability.
