@@ -31,6 +31,7 @@ We will answer these research questions by
 ## Outstanding task items
 
 ## Assets
+- [Google Drive Folder](https://drive.google.com/drive/folders/1boDhbGw33GAkAjBfXJN5OpuXCIW0Ai9B?usp=sharing)
 
 ### Research Plan (including Audience Identification documentation)
 
