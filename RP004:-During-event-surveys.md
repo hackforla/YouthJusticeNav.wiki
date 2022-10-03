@@ -12,7 +12,7 @@
 - How helpful, productive, relevant, and effective are activities and/or speakers throughout the day?
 
 ### Purpose
-- The purpose of these surveys/polls is to access how participants view each activity and/or speaker throughout the collabathon. We are interested in knowing if they are helpful, productive, relevant, and effective.
+- The purpose of these surveys/polls is to assess how participants view each activity and/or speaker throughout the collabathon. We are interested in knowing if they are helpful, productive, relevant, and effective.
 
 ### Methods
 - To answer the research question, we will administer short surveys to poll participants after each activity or speaker. The questions will be self-reported multiple choice or Likert scale type responses.
