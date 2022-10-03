@@ -16,6 +16,9 @@
 
 ### Methods
 - To answer the research question, we will administer short surveys to poll participants after each activity or speaker. The questions will be self-reported multiple choice or Likert scale type responses.
+- Quantitative analysis which will calculate descriptive statistics such as frequencies, averages, and percentages
+- Qualitative analysis (if asking open-ended questions in the survey).Thematic analysis to find themes in the experiences of participants during the event.
+
 
 ## Current Status
 
