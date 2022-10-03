@@ -19,6 +19,8 @@
 
 ### Methods
 - To answer the research questions, we will administer an application survey to collect information about potential participants, their past work experiences, intentions with participating, and availability.
+- We will analyze the data using quantitative measures (e.g., frequency tables for availability) and qualitative analyses to determine themes (e.g., why they are interested, prior experience, etc).
+
 
 ## Current Status
 
