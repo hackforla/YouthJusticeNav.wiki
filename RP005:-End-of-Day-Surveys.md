@@ -19,6 +19,9 @@ The purpose of the end of day surveys is:
 
 ### Methods
 The short survey will consist of self-report multiple choice and/or Likert-type responses.
+- Quantitative analysis which will calculate descriptive statistics such as frequencies, averages, and percentages.
+- Qualitative analysis (if asking open-ended questions in the survey). Thematic analysis to find themes  in the experiences of participants during the event.
+
 
 ## Current Status
 
