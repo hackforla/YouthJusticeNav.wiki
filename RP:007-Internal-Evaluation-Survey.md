@@ -12,12 +12,12 @@
 How effective was the collabathon from the stakeholder and other internal perspective?
 
 ### Purpose
-The purpose of this project is to assess the efficacy and execution of the collabathon to:
-* Identify strengths and weaknesses
-* Assess progress on collabathon product(s)
+The purpose of this survey is to assess if the delivery team’s expectations were met (stakeholder who attend the event are included in the delivery team), the strengths and weaknesses of the Collabathon as a method of creating youth justice content, and to gather recommendations for the Collabathon iterations.
 
 ### Methods
 Survey will use multiple choice items and short answer responses.
+- Quantitative analysis which will calculate descriptive statistics such as frequencies, averages, and percentages.
+- Qualitative analysis (if asking open-ended questions in the survey). Thematic analysis to find themes in the experiences of stakeholders and Hack for LA team after the event.
 
 ## Current Status
 
