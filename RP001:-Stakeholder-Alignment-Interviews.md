@@ -42,6 +42,14 @@
 
 ### Action Items Spreadsheet
 
+### Further Documentation
+For the forward-facing research plan that participants will see: 
+Link to External Research Plan: Stakeholder Alignment Interviews
+Link to interview guide and protocol on Google Doc
+Link to Zoom audio/video file on Google Drive
+Link to interview transcript from survey on a Google Doc
+
+
 ---
 ### Related Wiki Pages
 - [Research Home page](https://github.com/hackforla/YouthJusticeNav/wiki/Researcher)
