@@ -6,4 +6,5 @@
 
 **Branded Assets**
 * [YJN Presentation Slides](https://docs.google.com/presentation/d/1ePZ5qL9aMndKq2T6SBPVLGaTf1bHzkNvkv50_CL4IoQ/edit?usp=sharing)
-* [YJN Branded Document](https://docs.google.com/document/d/1-FauE09hME70Y_ro6gSvzkZCcAen8ml0fRqtO_SP3ls/edit?usp=sharing)
+* ~[YJN Branded Document](https://docs.google.com/document/d/1-FauE09hME70Y_ro6gSvzkZCcAen8ml0fRqtO_SP3ls/edit?usp=sharing)~ depreciated
+* [YJN Branded Document](https://docs.google.com/document/d/1rDmXOXfpfXqJ0O7i5bqLRi5IrADp1Fal6z-x4ysUCbs/template/preview)
