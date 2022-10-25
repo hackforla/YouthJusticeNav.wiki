@@ -23,6 +23,18 @@ Materials (ask at the beginning of the event before the activities and speakers)
 - > If you needed more, what should we add?
 - > If you were overwhelmed, what could we cut?
 
+Activity
+- On a Likert scale from strongly disagree to strongly agree, do you feel more informed after the activity?
+- On a scale from 1 to 5 (1 = not confident at all; 5 = extremely confident), how confident are you in the skill or topic?
+- On a scale from 1 to 5 (1 = not helpful at all; 5 = extremely helpful), how helpful was the activity?
+- How can we improve the activity?
+
+Speakers
+- Did you have any say in the speaker selection?
+- Did the speaker make you feel more empathy for the topic  or the constituent population?
+- On a Likert scale from strongly disagree to strongly agree, do you feel more informed after the speaker?
+- How can we improve on the speaker selection?
+- What other speakers would you like to have?
 
 ### Methods
 - To answer the research question, we will administer short surveys to poll participants after each activity or speaker. The questions will be self-reported multiple choice or Likert scale type responses.
