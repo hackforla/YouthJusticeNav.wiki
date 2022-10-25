@@ -15,7 +15,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 
 ***
 
-### Meeting Time
+### Meeting Times
 
 ***
 
