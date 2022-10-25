@@ -2,7 +2,7 @@
 [About the Project](Home)
 
 ## Stakeholders
-[Dashboard](Stakholders)
+[Dashboard](Stakeholders)
 
 ## Our Team
 [Joining the Team](Joining-the-Team)
