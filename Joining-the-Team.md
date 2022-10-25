@@ -17,6 +17,11 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 
 ### Meeting Times
 
+1. All-team Meeting Mondays: 4pm PST
+1. Biweekly Stakeholder Meeting Fridays: 3pm PST
+1. PM Meeting after Stakeholder Meeting Fridays: 4pm PST (Only PMs need to attend)
+1. Biweekly Team Meeting Fridays: 4:30pm PST
+
 ***
 
 ### Who are you?
