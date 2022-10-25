@@ -15,6 +15,10 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 
 ***
 
+### Meeting Time
+
+***
+
 ### Who are you?
 
 Click the link that applies to you to find a sequence of immediate action steps:
