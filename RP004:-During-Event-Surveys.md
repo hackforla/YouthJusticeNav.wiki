@@ -15,7 +15,7 @@
 ### Questions
 Materials (ask at the beginning of the event before the activities and speakers)
 - Did you read the materials in the packet?
-- > If not, the survey stops, gives them the link to the packet, and prompts them to retake the survey after they have read it. 
+  - If not, the survey stops, gives them the link to the packet, and prompts them to retake the survey after they have read it. 
 - On a Likert scale from strongly disagree to strongly agree, do you feel more informed after reviewing the materials?
 - Do you feel like you have the materials you need?
 - On a likert scale from “I needed more information” to “I was overwhelmed”,  the packet provides an appropriate amount of information.
