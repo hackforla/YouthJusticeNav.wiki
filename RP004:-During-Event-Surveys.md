@@ -9,11 +9,20 @@
 
 ## Summary of Research 
 
-### Question
-- How helpful, productive, relevant, and effective are activities and/or speakers throughout the day?
-
 ### Purpose
-- The purpose of these surveys/polls is to assess how participants view each activity and/or speaker throughout the collabathon. We are interested in knowing if they are helpful, productive, relevant, and effective.
+- The purpose of these surveys/polls is to assess how participants view each activity and/or speaker throughout the Collabathon. We are interested in knowing if they are helpful, productive, relevant, and effective.
+
+### Questions
+Materials (ask at the beginning of the event before the activities and speakers)
+- Did you read the materials in the packet?
+- > If not, the survey stops, gives them the link to the packet, and prompts them to retake the survey after they have read it. 
+- On a Likert scale from strongly disagree to strongly agree, do you feel more informed after reviewing the materials?
+- Do you feel like you have the materials you need?
+- On a likert scale from “I needed more information” to “I was overwhelmed”,  the packet provides an appropriate amount of information.
+- How can we improve the materials? 
+- > If you needed more, what should we add?
+- > If you were overwhelmed, what could we cut?
+
 
 ### Methods
 - To answer the research question, we will administer short surveys to poll participants after each activity or speaker. The questions will be self-reported multiple choice or Likert scale type responses.
