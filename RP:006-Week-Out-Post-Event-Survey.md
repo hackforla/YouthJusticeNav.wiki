@@ -5,6 +5,7 @@
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Collabathon](https://github.com/hackforla/YouthJusticeNav/wiki/Research:-Collabathon)
 - Roadmap document: [YJN: Research Roadmap: Collabathon](https://docs.google.com/document/d/100jrAKq5BHxTpDC6EfVUZivEleppI9cbG9aGe7p-2oc/edit?usp=sharing)
+- Internal Research Plan: [YJN: RP006: Week Out Post Event Survey](https://docs.google.com/document/d/1XRluGwec--JIa0y9NDasPloUNc-49wOVgJG-oxajNdI/edit#)
 
 ## Summary of Research 
 
