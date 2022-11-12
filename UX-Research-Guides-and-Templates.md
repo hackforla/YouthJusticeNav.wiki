@@ -15,8 +15,8 @@
 - XYZ [Edit]() | [Copy/Preview]() 
 - XYZ [Edit]() | [Copy/Preview]() 
 
-- Other
-  - [YJN: Document Template: Report Template](https://docs.google.com/document/d/1rDmXOXfpfXqJ0O7i5bqLRi5IrADp1Fal6z-x4ysUCbs/template/preview)
+#### Other
+- [YJN: Document Template: Report Template](https://docs.google.com/document/d/1rDmXOXfpfXqJ0O7i5bqLRi5IrADp1Fal6z-x4ysUCbs/template/preview)
 
 ### Template issues
 - [Research: Roadmap](https://github.com/hackforla/YouthJusticeNav/issues/new?assignees=&labels=feature%3A+research%2C+feature%3A+roadmap%2C+milestone%3A+missing%2C+Role%3A+UI%2FUX+research%2C+size%3A+0.50pt&template=research--roadmap.md&title=YJN%3A+Research+Roadmap%3A+%5Bname+of+type%5D) The start of a new roadmap
