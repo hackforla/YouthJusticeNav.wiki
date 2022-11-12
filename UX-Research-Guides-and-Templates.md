@@ -10,10 +10,10 @@
   - [YJN: Document Template: Research Roadmap](https://docs.google.com/document/d/1rIq_s2ggjDfPuGhFP_fjoY2SnWzzEoipNZ7RrqITpcY/template/preview)
 
 - Script Forms
-  - XYZ [Edit]() |[Copy/Preview]() 
-  - XYZ [Edit]() |[Copy/Preview]() 
-  - XYZ [Edit]() |[Copy/Preview]() 
-  - XYZ [Edit]() |[Copy/Preview]() 
+  - XYZ [Edit]() | [Copy/Preview]() 
+  - XYZ [Edit]() | [Copy/Preview]() 
+  - XYZ [Edit]() | [Copy/Preview]() 
+  - XYZ [Edit]() | [Copy/Preview]() 
 
 - Other
   - [YJN: Document Template: Report Template](https://docs.google.com/document/d/1rDmXOXfpfXqJ0O7i5bqLRi5IrADp1Fal6z-x4ysUCbs/template/preview)
