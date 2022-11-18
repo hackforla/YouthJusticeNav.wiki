@@ -7,7 +7,7 @@
 ### Other drafts
 
 #### New Architecture
-* [Copy of YJN: Info architecture draft](https://sites.google.com/d/17ckPaCEHPYYglHHLdoTX6D93ZFmk6PeR/p/1BZIvgNBePAkSIO96RWj-EwyjB7850NQq/edit)
+* [YJN: Info architecture draft](https://sites.google.com/d/17ckPaCEHPYYglHHLdoTX6D93ZFmk6PeR/p/1BZIvgNBePAkSIO96RWj-EwyjB7850NQq/edit)
   - Original Draft
   - Without alternate pages
   - edit rights for YJN team only
