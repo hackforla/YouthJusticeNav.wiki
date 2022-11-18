@@ -10,10 +10,9 @@
 - [YJN: Document Template: Research Roadmap](https://docs.google.com/document/d/1rIq_s2ggjDfPuGhFP_fjoY2SnWzzEoipNZ7RrqITpcY/template/preview)
 
 #### Research Forms
-- XYZ [Edit]() | [Copy/Preview]() 
-- XYZ [Edit]() | [Copy/Preview]() 
-- XYZ [Edit]() | [Copy/Preview]() 
-- XYZ [Edit]() | [Copy/Preview]() 
+- YJN: Research: Generic Form Template [Edit](https://docs.google.com/forms/d/19ZPDEk9sIBLufJ04DaaHsIBy7oui3_-nqXeIR2fy6C8/edit) | [Copy](https://docs.google.com/forms/d/19ZPDEk9sIBLufJ04DaaHsIBy7oui3_-nqXeIR2fy6C8/template/preview)
+- YJN: Research: Survey Template [Edit](https://docs.google.com/forms/d/1F0d5tHl3VTsM3MryoIbSBzsu2wXbA4NVKinSGmFqaqU/edit) | [Copy](https://docs.google.com/forms/d/1F0d5tHl3VTsM3MryoIbSBzsu2wXbA4NVKinSGmFqaqU/template/preview)
+- YJN: Research: Interview Template [Edit](https://docs.google.com/forms/d/1ZoPbTgRCgig1e3wAjVJZDYlALrgdwDY5m-eoNkNvEiM/edit) | [Copy](https://docs.google.com/forms/d/1ZoPbTgRCgig1e3wAjVJZDYlALrgdwDY5m-eoNkNvEiM/template/preview)
 
 #### Other
 - [YJN: Document Template: Report Template](https://docs.google.com/document/d/1rDmXOXfpfXqJ0O7i5bqLRi5IrADp1Fal6z-x4ysUCbs/template/preview)
