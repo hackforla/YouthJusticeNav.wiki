@@ -11,7 +11,7 @@
   - Original Draft
   - Without alternate pages
   - edit rights for YJN team only
-* [Copy2 of YJN: Info architecture draft](https://sites.google.com/d/1gPgl3Cz2259XXDjhV3z2BrqjPaVZtBQE/p/1TTZbe7Sw90LIg-8RjzQWcsqu8XlRWcXd/edit)
+* [Copy of YJN: Info architecture draft w/ Alternate Page Designs - stakeholder can edit](https://sites.google.com/d/1gPgl3Cz2259XXDjhV3z2BrqjPaVZtBQE/p/1TTZbe7Sw90LIg-8RjzQWcsqu8XlRWcXd/edit)
   - Copy of Original Draft 
   - With alternate pages
   - edit rights for stakeholders
