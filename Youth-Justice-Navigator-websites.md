@@ -12,7 +12,7 @@
   - Original Draft
   - Without alternate pages
   - edit rights for YJN team only
-* YJN: Info architecture draft w/ Alternate Page Designs | [edit](https://sites.google.com/d/1WXPOrvNHCfQW6juwn4uBNeMaSQw_bNj2/p/1DN2sm6EEiCeMX2AJR0MG2taWTSbF3NVd/edit?pli=1) 
+* YJN: Info architecture draft w/ Alternate Page Designs | [edit](https://sites.google.com/d/1WXPOrvNHCfQW6juwn4uBNeMaSQw_bNj2/p/1DN2sm6EEiCeMX2AJR0MG2taWTSbF3NVd/edit?pli=1) | [View](https://sites.google.com/hackforla.org/youth-justice-nav/home)
   - Copy of Original Draft
   - With alternate pages
   - Shared on stakeholder dashboard
