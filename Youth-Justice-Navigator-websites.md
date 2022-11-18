@@ -15,7 +15,7 @@
   - Copy of Original Draft 
   - With alternate pages
   - edit rights for stakeholders
-* [YJN: Info architecture draft](https://sites.google.com/d/1WXPOrvNHCfQW6juwn4uBNeMaSQw_bNj2/p/1DN2sm6EEiCeMX2AJR0MG2taWTSbF3NVd/edit?pli=1) 
+* [YJN: Info architecture draft w/ Alternate Page Designs](https://sites.google.com/d/1WXPOrvNHCfQW6juwn4uBNeMaSQw_bNj2/p/1DN2sm6EEiCeMX2AJR0MG2taWTSbF3NVd/edit?pli=1) 
   - Copy of Original Draft
   - With alternate pages
   - Shared on stakeholder dashboard
