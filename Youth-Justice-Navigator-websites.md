@@ -26,7 +26,7 @@
 
 #### alternate draft of current site
 * copy of Youth Justice Navigator - not the live site 2021-12-9 1:51pm | [ edit](https://sites.google.com/d/1YTj9X9AHDKb459OeyC2Ja6sYsCU43irh/p/1WvkSeo_5Qh6Kf7wXHLTSXkgSVzKPp1Oh/edit)
-  - an experiment to determine if the glossary could have a jump to letter section
+  - an experiment to determine if the glossary could have a jump to letter section (google sites does not support section bookmarking)
 
 
 
