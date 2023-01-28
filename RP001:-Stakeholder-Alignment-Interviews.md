@@ -31,7 +31,7 @@
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
-
+[Research Plan: RP001: Stakeholder Alignment Interviews](https://docs.google.com/document/d/1yv_I8F1pbbA06t_NZkJkB6mMn7utxIw9uL661DCXP24)
 ### Scripts
 
 ### Interview recordings & Transcripts
