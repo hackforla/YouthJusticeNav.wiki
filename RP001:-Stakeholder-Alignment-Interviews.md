@@ -27,7 +27,7 @@
 - Label: [Feature: RP001](https://github.com/hackforla/YouthJusticeNav/issues?q=is%3Aissue+is%3Aopen+label%3A%22Research%3A+RP001%22)
 
 ## Outstanding task items
-
+- See Epic Issue: [RP001: Stakeholder Alignment Interviews (Goals and Objectives): EPIC](https://github.com/hackforla/YouthJusticeNav/issues/76)
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
