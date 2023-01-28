@@ -36,10 +36,22 @@ Speakers
 - How can we improve on the speaker selection?
 - What other speakers would you like to have?
 
-### Methods
-- To answer the research question, we will administer short surveys to poll participants after each activity or speaker. The questions will be self-reported multiple choice or Likert scale type responses.
-- Quantitative analysis which will calculate descriptive statistics such as frequencies, averages, and percentages
-- Qualitative analysis (if asking open-ended questions in the survey).Thematic analysis to find themes in the experiences of participants during the event.
+###  Research Methods
+
+Survey
+
+Purpose of Method 
+- We are using this method to survey the views and opinions of the Collabathon participants multiple times throughout the Collabathon. We aim to field a short survey and reach a 100% response rate from Collabathon participants.
+
+Recruitment
+- We plan to recruit participants during the Collabathon by sharing a link to the survey instrument via the Chat function on Zoom (if virtual) after each activity and/or speaker. If the event is in-person, we will direct participants to the URL via Figjam.
+
+Protocol
+- The survey will be administered electronically via Google Form. The survey instrument will include a variety of multiple choice, Likert-scale, and open-ended questions. The data will be stored in a Google Sheets document which will be stored in a special secured Collabathon Drive separate from the Youth Justice Navigation Research (YJN Research) drive, the data will be deidentified and then added to the which will be managed and monitored by researchers and PMs at Hack for LA.
+
+###  Data Analysis
+
+- We will analyze the data using quantitative measures (e.g., frequency tables for availability) and qualitative analyses to determine themes (e.g., why are they interested, prior experience, etc.). Quantitative data analysis will be conducted in Google sheets and the qualitative data will be analyzed in a Google Doc.
 
 
 ## Current Status
