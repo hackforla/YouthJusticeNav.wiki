@@ -56,15 +56,15 @@ Protocol
 ## Timeline
 
 -Estimated Total Hours: 36 - 42 hours
-We anticipate the following timelines:
-Draft and finalize survey instruments 
- 6 - 12 hours (2 researchers, 3 to 6 hour each)
-Field surveys 
- During the duration of the Collabathon
-Full Analysis
-12  hours (2 researchers, 6 hours each)
-Deliver Research Insights
- 12 hours (2 researchers,  6 hours each)
+-We anticipate the following timelines:
+- Draft and finalize survey instruments
+  - 6 - 12 hours (2 researchers, 3 to 6 hour each)
+- Field surveys
+  - During the duration of the Collabathon
+- Full Analysis
+  - 12  hours (2 researchers, 6 hours each)
+- Deliver Research Insights
+  - 12 hours (2 researchers,  6 hours each)
 
 
 
