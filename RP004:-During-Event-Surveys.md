@@ -53,6 +53,20 @@ Protocol
 
 - We will analyze the data using quantitative measures (e.g., frequency tables for availability) and qualitative analyses to determine themes (e.g., why are they interested, prior experience, etc.). Quantitative data analysis will be conducted in Google sheets and the qualitative data will be analyzed in a Google Doc.
 
+## Timeline
+
+-Estimated Total Hours: 36 - 42 hours
+We anticipate the following timelines:
+Draft and finalize survey instruments 
+ 6 - 12 hours (2 researchers, 3 to 6 hour each)
+Field surveys 
+ During the duration of the Collabathon
+Full Analysis
+12  hours (2 researchers, 6 hours each)
+Deliver Research Insights
+ 12 hours (2 researchers,  6 hours each)
+
+
 
 ## Current Status
 
