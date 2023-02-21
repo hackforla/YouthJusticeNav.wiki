@@ -23,7 +23,7 @@
 - [Research: Update](https://github.com/hackforla/YouthJusticeNav/issues/new?assignees=&labels=feature%3A+research+audits%2C+Role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--update.md&title=Update+%5BReplace+with+RP+and+the+number+e.g.%2C+RP008%5D%3A+%5Bname+of+research%5D) Guides you through updating the wiki with the research project info - WIP
 
 #### YJN Guides
-* [Guide: HOW TO - WRITE A RESEARCH PLAN](https://docs.google.com/document/d/1TqFFTOQuCauNQicvMSAZr-JtD_5CgeCeIeXl_O8Ocpo/edit?pli=1)
+* [Guide: YJN: Research: How to Write a Research Plan](https://docs.google.com/document/d/1TqFFTOQuCauNQicvMSAZr-JtD_5CgeCeIeXl_O8Ocpo/edit?pli=1)
 
 #### Hack for LA Guides (all wip)
 * [Create a Guide: Synthesizing Research](https://github.com/hackforla/UI-UX/issues/46)
