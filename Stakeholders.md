@@ -45,7 +45,8 @@ The content will be converted to Markdown, so it can be easily edited by the leg
 - Legal content
   - [Stakeholders Know Your Rights Google drive](https://drive.google.com/drive/folders/1Pmsm2Wg0C7uQeaDSMzd0JKSkzCQFPx2i?usp=sharing)
 - Bios
-  - [Intern Bios](https://docs.google.com/document/d/1y0wFHz13clNjkBfyFEWLvZFMkpwqLWwO/edit)
+  - [Interns](https://docs.google.com/document/d/1y0wFHz13clNjkBfyFEWLvZFMkpwqLWwO/edit)
+  - [Jyoti](https://docs.google.com/document/d/11as4o9bVDj_EGXHjLzs8Hz6DxyPy9fGL/edit)
 - Images
   - [Intern Images](https://drive.google.com/drive/folders/1-dFywBCX_tI0E7o0vPSAxnEdUzottYt6?usp=sharing)
 
