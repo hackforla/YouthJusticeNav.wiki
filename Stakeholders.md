@@ -41,6 +41,8 @@
   - [Stakeholders Know Your Rights Google drive](https://drive.google.com/drive/folders/1Pmsm2Wg0C7uQeaDSMzd0JKSkzCQFPx2i?usp=sharing)
 - Bios
   - [Intern Bios](https://docs.google.com/document/d/1y0wFHz13clNjkBfyFEWLvZFMkpwqLWwO/edit)
+- Images
+  - [Intern Images](https://drive.google.com/drive/folders/1-dFywBCX_tI0E7o0vPSAxnEdUzottYt6?usp=sharing)
 
 ### 🗄️ Additional Information
 This is info that will not be on the website, but has informed the work being done
