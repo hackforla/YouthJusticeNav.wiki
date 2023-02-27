@@ -50,6 +50,7 @@ The content will be converted to Markdown, so it can be easily edited by the leg
 - Images
   - [Youth & Interns](https://drive.google.com/drive/folders/1RoxbUXi6G__9WilRqMp0jMWWoPvomMmK?usp=share_link)
   - [Jyoti Nanda](https://drive.google.com/drive/folders/1t5buONaacv31Js7nO2XMGD_owbYFrOdu?usp=share_link)
+  - [HfLA Team Members](https://drive.google.com/drive/folders/1T-LOoPcuSKp07Sc59sdeFO9JlmwV0Oka?usp=share_link)
 - Bio Cards
   - [Advisory Board](https://drive.google.com/drive/folders/1pYVrb_hnjtSw6oC-Vam87-djF-ARsKJu?usp=share_link)
 ### 🗄️ Additional Information
