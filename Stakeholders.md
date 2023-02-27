@@ -8,7 +8,7 @@
   - [currently on website](https://www.youthjusticenavigator.org/project-team)
 
 ### 📅 Meetings & Agendas
-- Stakeholder meetings Every other Friday at 3:00 PM PST via Zoom
+- Stakeholder meetings ~Every other Friday at 3:00 PM PST via Zoom~ current on hold
 - Agendas
   - Depreciated
     - [Youth Justice Nav Weekly Check In Running Agenda](https://docs.google.com/document/d/1kjvSHpBi8yEJxP25Pdr9XuMniUT99JLFABMp5YCusSA/edit#)
