@@ -28,7 +28,7 @@
 - Logo & Website design and color palette
   - [Design, current](https://github.com/hackforla/YouthJusticeNav/wiki/Design:-Current) 
   - [Design, history](https://github.com/hackforla/YouthJusticeNav/wiki/Design:-History)
-
+- [Figma Navigation Draft](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs?node-id=1%3A7&t=huoLLevESA3mB5nv-0)
 
 ### 📁 Site Content
 - Glossary 
