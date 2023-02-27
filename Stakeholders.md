@@ -23,12 +23,14 @@
 - [YouthJusticeNavigator.org](https://www.youthjusticenavigator.org/)
   - Research with Stakeholders and Youth that informed the first design
   - Prior information Architecture [Figma, sitemap](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs?node-id=360%3A2859)
-- Draft exploration for new info architecture prior to redesign
-  - New Low-Fi draft of info architecture (as of August 26, 2022) [Edit](https://sites.google.com/d/1WXPOrvNHCfQW6juwn4uBNeMaSQw_bNj2/p/1_G3dZpjLhN4AZjA-IOMfIUWSxymPrV4U/edit) | [View](https://sites.google.com/hackforla.org/youth-justice-nav/home)
 - Logo & Website design and color palette
   - [Design, current](https://github.com/hackforla/YouthJusticeNav/wiki/Design:-Current) 
   - [Design, history](https://github.com/hackforla/YouthJusticeNav/wiki/Design:-History)
-- [Figma Navigation Draft](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs?node-id=1%3A7&t=huoLLevESA3mB5nv-0)
+
+- Draft exploration for new info architecture prior to redesign
+  - Low-Fi draft of info architecture (as of February 27, 2023) [Edit](https://sites.google.com/d/1H40M8MyjoSpY4iBq62_ez10KMfirl_tw/p/1XO23dTZ6paPq1jKBHc_Cn7_lpMAG5KX4/edit)
+
+- [Figma Font, Style and Status Guide](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs?node-id=1%3A7&t=huoLLevESA3mB5nv-0)
 
 ### 📁 Site Content
 - Glossary 
