@@ -36,10 +36,11 @@
 
 ### 📁 Site Content
 - Glossary 
-  - [document](https://docs.google.com/document/d/1ICzwHfMqk_FeG_Kxmq8ex55Nf0hIXYvqLfM6N66YXSo/edit)
-  - [currently on website](https://www.youthjusticenavigator.org/glossary)
+  - [document](https://docs.google.com/document/d/1ICzwHfMqk_FeG_Kxmq8ex55Nf0hIXYvqLfM6N66YXSo/edit) | [v1 website page](https://www.youthjusticenavigator.org/glossary)
 - Legal content
   - [Stakeholders Know Your Rights Google drive](https://drive.google.com/drive/folders/1Pmsm2Wg0C7uQeaDSMzd0JKSkzCQFPx2i?usp=sharing)
+- Bios
+  - [Intern Bios](https://docs.google.com/document/d/1y0wFHz13clNjkBfyFEWLvZFMkpwqLWwO/edit)
 
 ### 🗄️ Additional Information
 This is info that will not be on the website, but has informed the work being done
