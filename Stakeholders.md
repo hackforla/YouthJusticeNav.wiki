@@ -35,6 +35,10 @@
     - [Backup 2023-02-27 9:50 AM PST](https://sites.google.com/d/1H40M8MyjoSpY4iBq62_ez10KMfirl_tw/p/1phoFwRBCD1sgx7aQuUI4arLNjopOZBR4/edit)
 - [Figma Font, Style and Status Guide](https://www.figma.com/file/65dhggLR6ik7CjoVEmFLKI/Youth-Justice-Nav-Designs?node-id=1%3A7&t=huoLLevESA3mB5nv-0)
 
+#### Future
+The content will be converted to Markdown, so it can be easily edited by the legal content stakeholders in the future.   The site will be a custom design.  Legal Content editors will edit it from this interface to make changes to legal content navigation Headings and Subheadings and to add content
+ - [markdown](https://hackforla.github.io/youthjusticenav-info/)
+
 ### 📁 Site Content
 - Glossary 
   - [document](https://docs.google.com/document/d/1ICzwHfMqk_FeG_Kxmq8ex55Nf0hIXYvqLfM6N66YXSo/edit) | [v1 website page](https://www.youthjusticenavigator.org/glossary)
