@@ -45,10 +45,10 @@ The content will be converted to Markdown, so it can be easily edited by the leg
 - Legal content
   - [Stakeholders Know Your Rights Google drive](https://drive.google.com/drive/folders/1Pmsm2Wg0C7uQeaDSMzd0JKSkzCQFPx2i?usp=sharing)
 - Bios
-  - [Interns](https://docs.google.com/document/d/1y0wFHz13clNjkBfyFEWLvZFMkpwqLWwO/edit)
+  - [Youth](https://docs.google.com/document/d/1y0wFHz13clNjkBfyFEWLvZFMkpwqLWwO/edit)
   - [Jyoti Nanda](https://docs.google.com/document/d/11as4o9bVDj_EGXHjLzs8Hz6DxyPy9fGL/edit)
 - Images
-  - [Intern Images](https://drive.google.com/drive/folders/1RoxbUXi6G__9WilRqMp0jMWWoPvomMmK?usp=share_link)
+  - [Youth & Interns](https://drive.google.com/drive/folders/1RoxbUXi6G__9WilRqMp0jMWWoPvomMmK?usp=share_link)
   - [Jyoti Nanda](https://drive.google.com/drive/folders/1t5buONaacv31Js7nO2XMGD_owbYFrOdu?usp=share_link)
 ### 🗄️ Additional Information
 This is info that will not be on the website, but has informed the work being done
