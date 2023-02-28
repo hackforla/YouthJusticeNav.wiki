@@ -60,4 +60,4 @@ This is info that will not be on the website, but has informed the work being do
 - Design Inspiration for v2 of the site
   - [BEYOND CRIMINAL COURTS](https://beyondcourts.org/en)
 ### Workshop
-- Guides
+- [Guides](https://github.com/hackforla/YouthJusticeNav/wiki/Info-Architecture-Guide)
